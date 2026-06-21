@@ -1,0 +1,37 @@
+footer {
+    background-color: var(--color-text);
+    color: #ccc;
+    padding: 48px 0 24px;
+    margin-top: 64px;
+    font-size: 0.9rem;
+}
+
+footer h5 {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+footer a {
+    color: #aaa;
+    transition: color var(--transition);
+    display: block;
+    margin-bottom: 8px;
+}
+
+footer a:hover {
+    color: var(--color-accent);
+}
+
+footer hr {
+    border-color: rgba(255,255,255,0.1);
+    margin: 32px 0 20px;
+}
+
+footer .footer-bottom {
+    color: #777;
+    font-size: 0.8rem;
+}

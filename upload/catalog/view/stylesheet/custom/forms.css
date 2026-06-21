@@ -1,0 +1,58 @@
+/* Inputuri */
+.form-control-custom {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-bg-white);
+    transition: border-color var(--transition), box-shadow var(--transition);
+    outline: none;
+}
+
+.form-control-custom:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(216, 90, 48, 0.12);
+}
+
+.form-label-custom {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 6px;
+}
+
+.form-group-custom {
+    margin-bottom: 20px;
+}
+
+/* Search bar */
+#search input {
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius) 0 0 var(--radius);
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color var(--transition);
+}
+
+#search input:focus {
+    border-color: var(--color-accent);
+}
+
+#search button {
+    background-color: var(--color-accent);
+    border: none;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    cursor: pointer;
+    transition: background-color var(--transition);
+}
+
+#search button:hover {
+    background-color: var(--color-accent-hover);
+}

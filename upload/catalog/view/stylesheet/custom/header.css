@@ -1,0 +1,128 @@
+/* Bara de sus (moneda, limba, cont) */
+#top {
+    background-color: var(--color-bg-white);
+    border-bottom: 1px solid var(--color-border);
+    padding: 8px 0;
+    font-size: 0.85rem;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-bar-left,
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-bar-item {
+    color: var(--color-text-muted);
+}
+
+.top-bar-link {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    transition: color var(--transition);
+}
+
+.top-bar-link:hover {
+    color: var(--color-accent);
+}
+
+/* Steag limba */
+.lang-flag {
+    width: 24px;
+    height: auto;
+    border-radius: 3px;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    transition: opacity var(--transition);
+}
+
+.lang-flag:hover {
+    opacity: 0.75;
+}
+
+#form-language .dropdown-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Header principal (logo + cautare + cos) */
+header {
+    background-color: var(--color-bg-white);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-main {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+#logo {
+    flex-shrink: 0;
+}
+
+#logo a {
+    display: inline-block;
+}
+
+#logo img {
+    max-height: 50px;
+    width: auto;
+}
+
+#logo h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+#logo h1 a {
+    color: var(--color-text);
+}
+
+#logo h1 a:hover {
+    color: var(--color-accent);
+}
+
+.header-search {
+    flex: 1;
+}
+
+.header-cart {
+    flex-shrink: 0;
+}
+
+/* Meniu navigare */
+nav#menu {
+    background-color: var(--color-bg-white);
+    border-bottom: 2px solid var(--color-border);
+}
+
+nav#menu .nav-link {
+    color: var(--color-text);
+    font-weight: 500;
+    padding: 14px 18px;
+    transition: color var(--transition);
+}
+
+nav#menu .nav-link:hover {
+    color: var(--color-accent);
+}
+
+nav#menu .nav-link.active {
+    color: var(--color-accent);
+    border-bottom: 2px solid var(--color-accent);
+}

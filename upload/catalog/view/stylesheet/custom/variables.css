@@ -1,0 +1,27 @@
+:root {
+    /* Culori principale */
+    --color-accent: #D85A30;
+    --color-accent-hover: #B84A22;
+    --color-accent-light: #F5E8E3;
+
+    /* Neutral */
+    --color-bg: #F8F8F6;
+    --color-bg-white: #FFFFFF;
+    --color-text: #1A1A1A;
+    --color-text-muted: #6B6B6B;
+    --color-border: #E0E0E0;
+
+    /* Umbre */
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+    --shadow-card-hover: 0 6px 24px rgba(0, 0, 0, 0.13);
+
+    /* Tipografie */
+    --font-main: 'Inter', 'Segoe UI', Arial, sans-serif;
+    --font-size-base: 16px;
+    --line-height-base: 1.6;
+
+    /* Spațiere */
+    --radius: 8px;
+    --radius-lg: 14px;
+    --transition: 0.2s ease;
+}
